@@ -1,11 +1,24 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import Base from "../layouts/Base.astro";
+import Hero from "../components/Hero.astro";
+import TechStrip from "../components/TechStrip.astro";
+import Services from "../components/Services.astro";
+import Work from "../components/Work.astro";
+import Process from "../components/Process.astro";
+import About from "../components/About.astro";
+import Faq from "../components/Faq.astro";
+import Contact from "../components/Contact.astro";
 ---
-
-<Layout>
-	<Welcome />
-</Layout>
+<Base
+  title="TechXaura | Web, Mobile App & AI Development Company"
+  description="TechXaura builds web and mobile apps, AI automation, and cloud solutions for businesses in Pakistan and worldwide. Talk to our Karachi-based engineering team."
+>
+  <Hero />
+  <TechStrip />
+  <Services />
+  <Work />
+  <Process />
+  <About />
+  <Faq />
+  <Contact />
+</Base>

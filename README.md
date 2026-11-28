@@ -1,10 +1,20 @@
-# Astro Starter Kit: Basics
+# TechXaura
+
+## Contact form delivery
+
+The project enquiry form sends submissions through Formspree. Create a form in
+Formspree, set its notification recipient to `techxauradev@techxaura.pro`, and
+copy its endpoint into `.env`:
 
 ```sh
-npm create astro@latest -- --template basics
+PUBLIC_FORMSPREE_ENDPOINT=https://formspree.io/f/your-form-id
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+Set the same variable in the production hosting environment. The form endpoint
+is public by design; do not put private API keys in `PUBLIC_` variables. The
+free plan has a monthly submission limit, so check Formspree's current plan
+details. The form reports an error instead of showing success if the endpoint
+is missing or the submission fails.
 
 ## 🚀 Project Structure
 

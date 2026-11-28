@@ -1,0 +1,82 @@
+---
+---
+<section class="band band-plate" id="contact" aria-labelledby="contact-title">
+  <div class="rail contact">
+    <div data-reveal>
+      <h2 class="h2" id="contact-title">Tell us what you want to build.</h2>
+      <p class="deck" style="margin-top:20px; font-size:18px;">Have a complex idea? Need a dedicated team to handle the entire lifecycle? We're ready to listen.</p>
+      
+      <ul class="ways" style="margin-top:48px;">
+        <li>
+          <span>Email</span>
+          <a href="mailto:techxauradev@techxaura.pro">techxauradev@techxaura.pro</a>
+        </li>
+        <li>
+          <span>Phone and WhatsApp</span>
+          <a href="tel:+923051245351">+92 305 1245351</a>
+        </li>
+        <li>
+          <span>Headquarters</span>
+          <p>Mehran Tower, Nazim Street, Block A, North Nazimabad, Karachi, Pakistan</p>
+        </li>
+      </ul>
+    </div>
+    
+    <div class="form-panel" id="formPanel" data-reveal>
+      <form class="form" id="quoteForm" novalidate>
+        <div class="two">
+          <div class="field">
+            <label for="f-name">Your name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" placeholder="John Doe" />
+          </div>
+          <div class="field">
+            <label for="f-email">Email address</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" aria-describedby="f-email-err" placeholder="john@company.com" />
+            <p class="err" id="f-email-err" hidden>Please enter a valid email address so we can reply.</p>
+          </div>
+        </div>
+        
+        <fieldset class="field">
+          <legend>What do you want to build?</legend>
+          <div class="chips" data-group="type" id="formType">
+            <button class="chip" type="button" aria-pressed="true" data-value="Web app">Web app</button>
+            <button class="chip" type="button" aria-pressed="false" data-value="Mobile app">Mobile app</button>
+            <button class="chip" type="button" aria-pressed="false" data-value="AI Automation">AI Automation</button>
+            <button class="chip" type="button" aria-pressed="false" data-value="Not sure yet">Not sure yet</button>
+          </div>
+        </fieldset>
+        
+        <fieldset class="field">
+          <legend>Project budget <span class="opt">(optional)</span></legend>
+          <div class="chips" data-group="budget">
+            <button class="chip" type="button" aria-pressed="false" data-value="Under $5k">Under $5k</button>
+            <button class="chip" type="button" aria-pressed="false" data-value="$5k to $15k">$5k - $15k</button>
+            <button class="chip" type="button" aria-pressed="false" data-value="$15k to $50k">$15k - $50k</button>
+            <button class="chip" type="button" aria-pressed="false" data-value="Over $50k">$50k+</button>
+          </div>
+        </fieldset>
+        
+        <div class="field">
+          <label for="f-msg">About the project <span class="opt">(optional)</span></label>
+          <textarea id="f-msg" name="message" placeholder="Tell us what you need, who will use it, and any deadlines you have in mind..."></textarea>
+        </div>
+        
+        <button class="btn btn-primary" type="submit">
+          Send project details
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5L10.5 8 6 12.5"/></svg>
+        </button>
+        <p class="err" id="f-submit-err" role="alert" hidden>
+          We couldn't send your details. Please email
+          <a href="mailto:techxauradev@techxaura.pro">techxauradev@techxaura.pro</a>.
+        </p>
+      </form>
+      
+      <div class="done" id="done" hidden role="status">
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="20" cy="20" r="18"/><path d="M12 20.5l5.5 5.5L28 15"/></svg>
+        <h3>Project details sent</h3>
+        <p id="doneText">We will reply by email to book a free call.</p>
+        <button class="linkbtn" type="button" id="again">Send details for another project</button>
+      </div>
+    </div>
+  </div>
+</section>

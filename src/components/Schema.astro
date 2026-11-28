@@ -1,0 +1,32 @@
+---
+const graph = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.techxaura.com/#organization",
+      name: "TechXaura",
+      url: "https://www.techxaura.com/",
+      logo: "https://www.techxaura.com/assets/mark-t.png",
+      email: "techxauradev@techxaura.pro",
+      telephone: "+92-305-1245351",
+      description: "Web, mobile app, AI, and cloud product development for businesses worldwide.",
+      areaServed: "Worldwide",
+      sameAs: [
+        "https://www.linkedin.com/company/techxaura",
+        "https://www.instagram.com/techxaura?gwpx=emNjZGo1Y2kzMmRo",
+        "https://www.facebook.com/share/1E2dAFZWc3/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.techxaura.com/#website",
+      url: "https://www.techxaura.com/",
+      name: "TechXaura",
+      inLanguage: "en",
+      publisher: { "@id": "https://www.techxaura.com/#organization" }
+    }
+  ]
+};
+---
+<script type="application/ld+json" set:html={JSON.stringify(graph)} />
