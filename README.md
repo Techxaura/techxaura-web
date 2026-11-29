@@ -6,6 +6,7 @@ The project enquiry form sends submissions through Formspree. Create a form in
 Formspree, set its notification recipient to `techxauradev@techxaura.pro`, and
 copy its endpoint into `.env`:
 
+
 ```sh
 PUBLIC_FORMSPREE_ENDPOINT=https://formspree.io/f/your-form-id
 ```
